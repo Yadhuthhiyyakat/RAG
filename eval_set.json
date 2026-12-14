@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What prefix does nomic-embed-text need when indexing documents?",
+    "expected_source": "rag_notes.md",
+    "expected_page": 1
+  },
+  {
+    "question": "What chunk size and overlap are recommended?",
+    "expected_source": "rag_notes.md",
+    "expected_page": 1
+  },
+  {
+    "question": "Which distance metric should ChromaDB use instead of L2?",
+    "expected_source": "rag_notes.md",
+    "expected_page": 1
+  },
+  {
+    "question": "How do I enable and start the Ollama systemd service on CachyOS?",
+    "expected_source": "cachyos_tips.txt",
+    "expected_page": 1
+  },
+  {
+    "question": "Which local model and batch size fit a Ryzen 5 2500U with 12 GB RAM?",
+    "expected_source": "cachyos_tips.txt",
+    "expected_page": 1
+  }
+]

@@ -1,0 +1,11 @@
+CachyOS & Low-RAM Study Workstation Notes
+
+1. Package Management
+CachyOS is based on Arch Linux and uses pacman for system packages. For Python projects, uv manages virtual environments and dependencies cleanly via pyproject.toml.
+
+2. Running Ollama as a Service
+After installing Ollama, enable and start the systemd daemon so models stay available in the background:
+  sudo systemctl enable --now ollama
+
+3. Hardware Budget (Ryzen 5 2500U, 12 GB RAM)
+With 4 cores / 8 threads and no dedicated GPU, CPU inference works best with compact quantized models like qwen2.5:3b (num_ctx=4096) and small embedding batches (8 chunks per call) to avoid memory spikes.
